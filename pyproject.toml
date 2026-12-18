@@ -1,0 +1,19 @@
+[project]
+name = "project-kropf-032027"
+version = "0.1.0"
+description = "project-kropf-032027 industrial neuralforecast"
+readme = "README.md"
+authors = [
+    { name = "bene3004", email = "kandler.benedikt@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "neuralforecast>=3.4.1",
+]
+
+[project.scripts]
+project-kropf-032027 = "project_kropf_032027:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
