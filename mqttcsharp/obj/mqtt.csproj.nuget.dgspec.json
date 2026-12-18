@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/bene/abschlussarbeit/project_kropf_032027/mqttcsharp/mqtt.csproj": {}
+  },
+  "projects": {
+    "/Users/bene/abschlussarbeit/project_kropf_032027/mqttcsharp/mqtt.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/bene/abschlussarbeit/project_kropf_032027/mqttcsharp/mqtt.csproj",
+        "projectName": "mqtt",
+        "projectPath": "/Users/bene/abschlussarbeit/project_kropf_032027/mqttcsharp/mqtt.csproj",
+        "packagesPath": "/Users/bene/.nuget/packages/",
+        "outputPath": "/Users/bene/abschlussarbeit/project_kropf_032027/mqttcsharp/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/bene/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "framework": "net7.0",
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net7.0": {
+          "framework": "net7.0",
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "M2Mqtt": {
+              "target": "Package",
+              "version": "[4.3.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.101/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
